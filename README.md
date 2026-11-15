@@ -11,7 +11,7 @@ It has two parts:
 
 The dataset spans 2026-03-01 to 2026-08-31: 15,000 users who signed up through four acquisition channels (organic, referral, paid_search, influencer), on either a monthly or annual plan, across ios/android/web.
 
-**See also:** [Power BI dashboard](https://github.com/sheha61-boop/subscription-app-powerbi-dashboard), the visual companion to this analysis, built on the same dataset.
+**See also:** [Power BI dashboard](https://github.com/menna-mohamed-sh/subscription-app-powerbi-dashboard), the visual companion to this analysis, built on the same dataset.
 
 ## The story in one paragraph
 
