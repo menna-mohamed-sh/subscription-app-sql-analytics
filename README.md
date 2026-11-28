@@ -39,9 +39,9 @@ In June 2026 the monthly plan's price rose from $12.99 to $15.99. Monthly-plan c
 
 ### Recommendations
 
-1. Re-examine the June price increase for existing monthly subscribers (e.g. grandfathering or an annual-plan offer), since churn doubled for exactly that group.
-2. Staff billing support for the first days of each month, and route end-of-month cancellation requests to a retention offer.
-3. Don't rely on complaints to predict churn. Monitor behaviour, such as falling usage, for the silent majority.
+1. Re-examine the June price increase for existing monthly subscribers (e.g. grandfathering or an annual-plan offer). Monthly-plan churn doubled, from 12-14% a month to 27-28%, for exactly that group, while annual users declined only 3.9%-5.7%.
+2. Staff billing support for the first days of each month, when 69% of billing complaints arrive, and route end-of-month cancellation requests (the last ~5 days, just before the next charge) to a retention offer.
+3. Don't rely on complaints to predict churn. 89% of users who asked to cancel never complained first, so monitor behaviour, such as falling usage, for the silent majority.
 
 ## Files
 
